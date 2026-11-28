@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /*
  * (c) Christian Gripp <mail@core23.de>
  *
@@ -19,8 +21,7 @@ final class ConfigurationTest extends TestCase
     {
         $processor = new Processor();
 
-        $config = $processor->processConfiguration(new Configuration(), [[
-        ]]);
+        $config = $processor->processConfiguration(new Configuration(), [[]]);
 
         $expected = [
             'secure' => [
